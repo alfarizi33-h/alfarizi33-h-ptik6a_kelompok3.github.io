@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>PTIK 6A - Struktur Kelas</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <link href="assets/img/favicon.ico" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    
+  </style>
+</head>
+
+<body class="pricing-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <h1 class="sitename">Kelompok 3</h1>
+      </a>
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li class="dropdown">
+            <a href="#"><span>Profil</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="dosen.html">Dosen PA</a></li>
+              <li><a href="anggota.html">Anggota</a></li>
+              <li><a href="struktur.html" class="active">Struktur Kelas</a></li>
+            </ul>
+          </li>
+          <li><a href="matkul.html">Mata Kuliah</a></li>
+          <li><a href="album.html">Album</a></li>
+          <li><a href="contact.html">Kontak</a></li>
+          <li><a href="project.html">Project</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+      <a class="btn-getstarted" href="anggota.html">Lihat Anggota</a>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title" data-aos="fade">
+      <div class="heading">
+        <div class="container">
+          <div class="row d-flex justify-content-center text-center">
+            <div class="col-lg-8">
+              <h1><strong>Struktur Kelas</strong></h1>
+              <p class="mb-0"><strong> kepengurusan resmi kelas PTIK 6A — dibangun bersama, dijalankan bersama.</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="breadcrumbs">
+        <div class="container">
+          <ol>
+            <li><a href="index.html">Beranda</a></li>
+            <li class="current">Struktur Kelas</li>
+          </ol>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Struktur Section -->
+    <section class="struktur-section">
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="row justify-content-center mb-5" data-aos="fade-up">
+          <div class="col-lg-6 text-center">
+            <span class="section-eyebrow">PTIK 6A · Kepengurusan Kelas</span>
+            <h2 class="section-title-main">Struktur <span>Organisasi</span> Kelas</h2>
+            <div class="title-line mx-auto"></div>
+            <p class="section-desc mx-auto">Klik setiap kartu untuk melihat detail lengkap anggota kepengurusan kelas PTIK 6A.</p>
+          </div>
+        </div>
+
+        <!-- DOSEN PA -->
+        <div class="row justify-content-center mb-2" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-lg-3 col-md-5 col-sm-7">
+            <div class="row-label"><span class="level-badge">Dosen Pembimbing Akademik</span></div>
+            <div class="profile-card card-dosen"
+              onclick="openModal('Yulifda Elin Yuspita, M.Kom','Dosen PA','dosen','YE','NIP 2022129102','Aktif','https://wa.me/6285274528223','dosen')">
+              <div class="card-header-band"></div>
+              <div class="card-photo-wrap">
+                <a href="assets/img/struktur/dosen-pa.jpg"><img src="assets/img/yulifda.jpg" class="card-photo-img" alt="yulifda">
+                  <div class="card-photo-initials">YE</div>
+                </a>
+              </div>
+              <div class="card-body-inner">
+                <span class="card-jabatan">Dosen PA</span>
+                <p class="card-name">Yulifda Elin Yuspita, M.Kom</p>
+                <div class="card-click-hint"><i class="bi bi-cursor-fill"></i> Klik untuk detail</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Connector -->
+        <div class="org-connector"><div class="line-v"></div></div>
+
+        <!-- KOSMA -->
+        <div class="row justify-content-center mb-2" data-aos="fade-up" data-aos-delay="150">
+          <div class="col-lg-3 col-md-5 col-sm-7">
+            <div class="row-label"><span class="level-badge">Ketua Kelas (Kosma)</span></div>
+            <div class="profile-card card-kosma"
+              onclick="openModal('Ahmad Syarif','Kosma','kosma','AS','NIM 2523022','Aktif','https://wa.me/6281348070419','kosma')">
+              <div class="card-header-band"></div>
+              <div class="card-photo-wrap">
+                <a href="assets/img/team/kosma.jpg"><img src="assets/img/team/syarif.jpg" class="card-photo-img" alt="Ahmad Syarif"></a>
+                  <div class="card-photo-initials">AS</div>
+                </a>
+              </div>
+              <div class="card-body-inner">
+                <span class="card-jabatan">Kosma</span>
+                <p class="card-name">Ahmad Syarif</p>
+                <div class="card-click-hint"><i class="bi bi-cursor-fill"></i> Klik untuk detail</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Connector V -->
+        <div class="org-connector"><div class="line-v"></div></div>
+
+        <!-- WAKOSMA (2 orang) -->
+        <div class="row justify-content-center mb-2" data-aos="fade-up" data-aos-delay="200">
+          <div class="col-12">
+            <div class="row-label"><span class="level-badge">Wakil Ketua Kelas (Wakosma)</span></div>
+          </div>
+          <div class="col-lg-3 col-md-5 col-sm-6 mb-3 mb-md-0 px-3" data-aos="fade-right" data-aos-delay="250">
+            <div class="profile-card card-wakosma"
+              onclick="openModal('Ahmad Ali Ramlan','Wakosma I','wakosma','AA','NIM 2523006','Aktif','https://wa.me/6282180987229','wakosma')">
+              <div class="card-header-band"></div>
+              <div class="card-photo-wrap">
+                <a href="assets/img/struktur/wakosma1.jpg"><img src="assets/img/team/aan.jpg" class="card-photo-img" alt="aan"></a>
+                  <div class="card-photo-initials">AA</div>
+                </a>
+              </div>
+              <div class="card-body-inner">
+                <span class="card-jabatan">Wakosma I</span>
+                <p class="card-name">Ahmad Ali Ramlan</p>
+                <div class="card-click-hint"><i class="bi bi-cursor-fill"></i> Klik untuk detail</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-5 col-sm-6 px-3" data-aos="fade-left" data-aos-delay="250">
+            <div class="profile-card card-wakosma"
+              onclick="openModal('Muhammad Al Farizi','Wakosma II','wakosma','MF','NIM 2523021','Aktif','https://wa.me/6289660863383','wakosma')">
+              <div class="card-header-band"></div>
+              <div class="card-photo-wrap">
+                <a href="assets/img/struktur/wakosma2.jpg"><img src="assets/img/team/rizz.jpg" class="card-photo-img" alt="Farizi"></a>
+                  <div class="card-photo-initials">MF</div>
+                </a>
+              </div>
+              <div class="card-body-inner">
+                <span class="card-jabatan">Wakosma II</span>
+                <p class="card-name">Muhammad Al Farizi</p>
+                <div class="card-click-hint"><i class="bi bi-cursor-fill"></i> Klik untuk detail</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Connector H -->
+        <div class="org-connector"><div class="line-v"></div></div>
+
+        <!-- BENDAHARA + SEKRETARIS -->
+        <div class="row justify-content-center" data-aos="fade-up" data-aos-delay="300">
+          <div class="col-12">
+            <div class="row-label"><span class="level-badge">Staf Kelas</span></div>
+          </div>
+          <div class="col-lg-3 col-md-5 col-sm-6 mb-3 mb-md-0 px-3" data-aos="fade-right" data-aos-delay="350">
+            <div class="profile-card card-bendahara"
+              onclick="openModal('Salsabila Nazura','Bendahara','bendahara','SN','NIM 2523037','Aktif','https://wa.me/6281380862130','bendahara')">
+              <div class="card-header-band"></div>
+              <div class="card-photo-wrap">
+                <a href="assets/img/struktur/bendahara.jpg"><img src="assets/img/team/zura.png" class="card-photo-img" alt="zura"></a>
+                  <div class="card-photo-initials">SN</div>
+                </a>
+              </div>
+              <div class="card-body-inner">
+                <span class="card-jabatan">Bendahara</span>
+                <p class="card-name">Salsabila Nazura</p>
+                <div class="card-click-hint"><i class="bi bi-cursor-fill"></i> Klik untuk detail</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-5 col-sm-6 px-3" data-aos="fade-left" data-aos-delay="350">
+            <div class="profile-card card-sekretaris"
+              onclick="openModal('Nur Adilah','Sekretaris','sekretaris','NA','NIM 2523003','Aktif','https://wa.me/628139721838','sekretaris')">
+              <div class="card-header-band"></div>
+              <div class="card-photo-wrap">
+                <a href="assets/img/struktur/sekretaris.jpg"><img src="assets/img/team/dila.jpg" class="card-photo-img" alt="dila"></a>
+                  <div class="card-photo-initials">NA</div>
+                </a>
+              </div>
+              <div class="card-body-inner">
+                <span class="card-jabatan">Sekretaris</span>
+                <p class="card-name">Nur Adilah</p>
+                <div class="card-click-hint"><i class="bi bi-cursor-fill"></i> Klik untuk detail</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── MODAL ─── -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
+    <div class="modal-card" id="modalCard">
+      <div class="modal-header-band" id="modalBand"></div>
+      <button class="modal-close" onclick="closeModal()"><i class="bi bi-x-lg"></i></button>
+      <div class="modal-photo-wrap">
+        <div class="modal-photo-initials" id="modalInitials"></div>
+      </div>
+      <div class="modal-body">
+        <span class="modal-jabatan-badge" id="modalBadge"></span>
+        <p class="modal-name" id="modalName"></p>
+        <div class="modal-info-grid">
+          <div class="modal-info-item">
+            <div class="modal-info-label">NIM/NIP</div>
+            <div class="modal-info-value" id="modalNim"></div>
+          </div>
+          <div class="modal-info-item">
+            <div class="modal-info-label">Status</div>
+            <div class="modal-info-value status-active" id="modalStatus"></div>
+          </div>
+        </div>
+        <a href="#" class="modal-contact-btn" id="modalContact">
+          <i class="bi bi-whatsapp"></i> Hubungi via WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer id="footer" class="footer position-relative light-background">
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Universitas Sjech M.Djamil Djambek</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>PTIK 6A — Pendidikan Teknologi Informatika dan Komputer</p>
+            <p class="mt-3"><a href="mailto:ptik6a@gmail.com"><strong>Email:</strong> <span>ptik6a@gmail.com</span></a></p>
+          </div>
+           <div class="social-links d-flex mt-4">
+            <a href="https://www.instagram.com/ptik23a?igsh=MTJodWF4MWZ4OGVlNw=="><i class="bi bi-instagram"></i></a>
+            <a href="https://share.google/kx2rVXULirOR7UNOo"><i class="bi bi-github"></i></a>
+            <a href="https://chat.whatsapp.com/GCkloVydiRc89pVmuzohTd"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="tentang.html">Tentang</a></li>
+            <li><a href="matkul.html">Mata Kuliah</a></li>
+            <li><a href="album.html">Album</a></li>
+            <li><a href="contact.html">Kontak</a></li>
+            <li><a href="project.html">Project</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Profil</h4>
+          <ul>
+            <li><a href="dosen.html">Dosen PA</a></li>
+            <li><a href="anggota.html">Anggota</a></li>
+            <li><a href="struktur.html">Struktur Kelas</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Kelompok 3 6A</strong></span></p>
+      
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <div id="preloader"></div>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    
+  </script>
+
+</body>
+</html>
